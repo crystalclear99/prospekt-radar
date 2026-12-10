@@ -12422,3 +12422,734 @@
 {"date": "2026-12-04", "key": "penny|mozzarella|1.0kg", "store": "PENNY", "pct": 30.0, "price": 5.19}
 {"date": "2026-12-04", "key": "penny|windringe|0.1kg", "store": "PENNY", "pct": 30.0, "price": 1.39}
 {"date": "2026-12-04", "key": "penny|lebkuchen allerlei|0.6kg", "store": "PENNY", "pct": 30.0, "price": 2.44}
+{"date": "2026-12-10", "key": "billa|lindt lindor kugeln milch|0.5kg", "store": "BILLA", "pct": 66.0, "price": 9.99}
+{"date": "2026-12-10", "key": "billa|lindt lindor kugeln lieblingsmix|0.5kg", "store": "BILLA", "pct": 66.0, "price": 9.99}
+{"date": "2026-12-10", "key": "billa|lindt lindor kugeln assortiert|0.5kg", "store": "BILLA", "pct": 66.0, "price": 9.99}
+{"date": "2026-12-10", "key": "billa|4 diamanten thunfisch getrocknete tomaten krauter|0.085kg", "store": "BILLA", "pct": 66.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|4 diamanten thunfisch red curry|0.085kg", "store": "BILLA", "pct": 66.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|4 diamanten thunfisch puttanesca|0.085kg", "store": "BILLA", "pct": 66.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|4 diamanten thunfisch french dressing|0.085kg", "store": "BILLA", "pct": 66.0, "price": 0.99}
+{"date": "2026-12-10", "key": "interspar|tefal pfanne simplicity|1.0Stk", "store": "INTERSPAR", "pct": 62.5, "price": 11.99}
+{"date": "2026-12-10", "key": "interspar|kelomat pfanne hot|1.0Stk", "store": "INTERSPAR", "pct": 62.1, "price": 24.99}
+{"date": "2026-12-10", "key": "billa|felix grill paprika ketchup|0.45kg", "store": "BILLA", "pct": 57.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|felix zwiebel senf ketchup|0.45kg", "store": "BILLA", "pct": 57.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|puntigamer das bierige bier|0.5l", "store": "BILLA", "pct": 55.2, "price": 0.69}
+{"date": "2026-12-10", "key": "billa plus|puntigamer das bierige bier|0.5l", "store": "BILLA PLUS", "pct": 55.2, "price": 0.69}
+{"date": "2026-12-10", "key": "billa|pesendorfer goji beere|0.15kg", "store": "BILLA", "pct": 55.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|kombi boreklik|0.8kg", "store": "PENNY", "pct": 55.0, "price": 2.69}
+{"date": "2026-12-10", "key": "interspar|kelomat crepechef induktion|1.0Stk", "store": "INTERSPAR", "pct": 54.4, "price": 17.95}
+{"date": "2026-12-10", "key": "billa|alnatura feigen|0.25kg", "store": "BILLA", "pct": 54.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|billa cosmopolitan|0.25l", "store": "BILLA", "pct": 54.0, "price": 0.99}
+{"date": "2026-12-10", "key": "penny|bergkase|0.2kg", "store": "PENNY", "pct": 53.0, "price": 1.49}
+{"date": "2026-12-10", "key": "penny|osterkron|0.15kg", "store": "PENNY", "pct": 53.0, "price": 1.49}
+{"date": "2026-12-10", "key": "hofer|apfel tessa|1.0kg", "store": "HOFER", "pct": 52.2, "price": 1.19}
+{"date": "2026-12-10", "key": "hofer|tomaten|1.0kg", "store": "HOFER", "pct": 52.2, "price": 1.19}
+{"date": "2026-12-10", "key": "penny|coca cola cola|1.5l", "store": "PENNY", "pct": 52.2, "price": 1.19}
+{"date": "2026-12-10", "key": "hofer|cherrytomaten paradizer|0.25kg", "store": "HOFER", "pct": 51.7, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|kuwopa servietten happy birthday|20.0Stk", "store": "BILLA", "pct": 51.0, "price": 1.59}
+{"date": "2026-12-10", "key": "maximarkt|frankenmarkter mineralwasser|1.5l", "store": "Maximarkt", "pct": 50.7, "price": 0.37}
+{"date": "2026-12-10", "key": "hofer|sonnhof rinderfaschiertes|0.8kg", "store": "HOFER", "pct": 50.6, "price": 4.69}
+{"date": "2026-12-10", "key": "billa plus|voslauer mineralwasser|1.5l", "store": "BILLA PLUS", "pct": 50.5, "price": 0.49}
+{"date": "2026-12-10", "key": "lidl|danone obstgarten|0.175kg", "store": "Lidl", "pct": 50.4, "price": 0.64}
+{"date": "2026-12-10", "key": "billa plus|ehrmann obstgarten|0.175kg", "store": "BILLA PLUS", "pct": 50.4, "price": 0.64}
+{"date": "2026-12-10", "key": "billa|danone obstgarten|0.175kg", "store": "BILLA", "pct": 50.4, "price": 0.64}
+{"date": "2026-12-10", "key": "interspar|schardinger proteintraum|0.2kg", "store": "INTERSPAR", "pct": 50.4, "price": 0.64}
+{"date": "2026-12-10", "key": "billa|gosser marzen|0.33l", "store": "BILLA", "pct": 50.4, "price": 0.64}
+{"date": "2026-12-10", "key": "billa plus|gosser marzen|0.33l", "store": "BILLA PLUS", "pct": 50.4, "price": 0.64}
+{"date": "2026-12-10", "key": "billa|ottakringer helles|0.5l", "store": "BILLA", "pct": 50.4, "price": 0.69}
+{"date": "2026-12-10", "key": "billa|coca cola cola|0.33l", "store": "BILLA", "pct": 50.4, "price": 0.69}
+{"date": "2026-12-10", "key": "billa plus|coca cola cola|0.33l", "store": "BILLA PLUS", "pct": 50.4, "price": 0.69}
+{"date": "2026-12-10", "key": "eurospar|coca cola cola|0.33l", "store": "EUROSPAR", "pct": 50.4, "price": 0.69}
+{"date": "2026-12-10", "key": "interspar|coca cola cola|0.33l", "store": "INTERSPAR", "pct": 50.4, "price": 0.69}
+{"date": "2026-12-10", "key": "spar|coca cola cola|0.33l", "store": "SPAR", "pct": 50.4, "price": 0.69}
+{"date": "2026-12-10", "key": "maximarkt|coca cola cola|0.33l", "store": "Maximarkt", "pct": 50.4, "price": 0.69}
+{"date": "2026-12-10", "key": "lidl|granatapfel|1.0Stk", "store": "Lidl", "pct": 50.3, "price": 0.74}
+{"date": "2026-12-10", "key": "billa|voslauer balance|0.75l", "store": "BILLA", "pct": 50.3, "price": 0.74}
+{"date": "2026-12-10", "key": "eurospar|voslauer balance|0.75l", "store": "EUROSPAR", "pct": 50.3, "price": 0.74}
+{"date": "2026-12-10", "key": "interspar|voslauer balance|0.75l", "store": "INTERSPAR", "pct": 50.3, "price": 0.74}
+{"date": "2026-12-10", "key": "spar|voslauer balance|0.75l", "store": "SPAR", "pct": 50.3, "price": 0.74}
+{"date": "2026-12-10", "key": "maximarkt|voslauer balance|0.75l", "store": "Maximarkt", "pct": 50.3, "price": 0.74}
+{"date": "2026-12-10", "key": "penny|schardinger formil h vollmilch|1.0l", "store": "PENNY", "pct": 50.3, "price": 0.8}
+{"date": "2026-12-10", "key": "billa|pilsner urquell bier|0.5l", "store": "BILLA", "pct": 50.3, "price": 0.79}
+{"date": "2026-12-10", "key": "billa|stiegl goldbrau|0.5l", "store": "BILLA", "pct": 50.3, "price": 0.79}
+{"date": "2026-12-10", "key": "billa plus|schardinger bergbauern joghurt|0.5kg", "store": "BILLA PLUS", "pct": 50.3, "price": 0.94}
+{"date": "2026-12-10", "key": "billa|schardinger bergbauern joghurt|0.5kg", "store": "BILLA", "pct": 50.3, "price": 0.94}
+{"date": "2026-12-10", "key": "hofer|back box sonnenblumenbrot|0.5kg", "store": "HOFER", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "hofer|oreo original kekse|0.11kg", "store": "HOFER", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "lidl|romatomaten|0.5kg", "store": "Lidl", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "spar|spar salatherzen|2.0Stk", "store": "SPAR", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "eurospar|coca cola cola|1.0l", "store": "EUROSPAR", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "interspar|coca cola cola|1.0l", "store": "INTERSPAR", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "spar|coca cola cola|1.0l", "store": "SPAR", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "maximarkt|coca cola cola|1.0l", "store": "Maximarkt", "pct": 50.2, "price": 0.99}
+{"date": "2026-12-10", "key": "interspar|tann kalbsleberstreichwurst|0.1kg", "store": "INTERSPAR", "pct": 50.2, "price": 1.04}
+{"date": "2026-12-10", "key": "spar|tann kalbsleberstreichwurst|0.1kg", "store": "SPAR", "pct": 50.2, "price": 1.04}
+{"date": "2026-12-10", "key": "lidl|dulano delikatess edelsalami xxl|0.15kg", "store": "Lidl", "pct": 50.2, "price": 1.09}
+{"date": "2026-12-10", "key": "billa|mucki proteindrink|0.5l", "store": "BILLA", "pct": 50.2, "price": 1.24}
+{"date": "2026-12-10", "key": "interspar|coca cola cola|1.5l", "store": "INTERSPAR", "pct": 50.2, "price": 1.24}
+{"date": "2026-12-10", "key": "maximarkt|coca cola cola|1.5l", "store": "Maximarkt", "pct": 50.2, "price": 1.24}
+{"date": "2026-12-10", "key": "eurospar|zott monte white|0.4kg", "store": "EUROSPAR", "pct": 50.2, "price": 1.39}
+{"date": "2026-12-10", "key": "spar|zott monte mega|0.4kg", "store": "SPAR", "pct": 50.2, "price": 1.39}
+{"date": "2026-12-10", "key": "spar|zott monte white|0.4kg", "store": "SPAR", "pct": 50.2, "price": 1.39}
+{"date": "2026-12-10", "key": "hofer|lu mikado|0.075kg", "store": "HOFER", "pct": 50.2, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|dr oetker bistro baguette|0.25kg", "store": "BILLA", "pct": 50.2, "price": 1.49}
+{"date": "2026-12-10", "key": "eurospar|schardinger pizzakase|0.2kg", "store": "EUROSPAR", "pct": 50.2, "price": 1.49}
+{"date": "2026-12-10", "key": "spar|schardinger pizzakase|0.2kg", "store": "SPAR", "pct": 50.2, "price": 1.49}
+{"date": "2026-12-10", "key": "norma|coca cola cola|2.0l", "store": "NORMA", "pct": 50.2, "price": 1.44}
+{"date": "2026-12-10", "key": "interspar|yakult drink|0.39l", "store": "INTERSPAR", "pct": 50.1, "price": 1.79}
+{"date": "2026-12-10", "key": "spar|yakult drink|0.39l", "store": "SPAR", "pct": 50.1, "price": 1.79}
+{"date": "2026-12-10", "key": "eurospar|oreo original kekse|0.176kg", "store": "EUROSPAR", "pct": 50.1, "price": 1.79}
+{"date": "2026-12-10", "key": "interspar|oreo original kekse|0.176kg", "store": "INTERSPAR", "pct": 50.1, "price": 1.79}
+{"date": "2026-12-10", "key": "lidl|iglo cremespinat|0.6kg", "store": "Lidl", "pct": 50.1, "price": 1.74}
+{"date": "2026-12-10", "key": "billa|milka schokolade|0.15kg", "store": "BILLA", "pct": 50.1, "price": 1.89}
+{"date": "2026-12-10", "key": "billa plus|toblerone schokolade|0.1kg", "store": "BILLA PLUS", "pct": 50.1, "price": 1.99}
+{"date": "2026-12-10", "key": "billa plus|milka schokolade|0.15kg", "store": "BILLA PLUS", "pct": 50.1, "price": 1.89}
+{"date": "2026-12-10", "key": "billa|toblerone milchschokolade|0.1kg", "store": "BILLA", "pct": 50.1, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|dr oetker ristorante pizza|0.32kg", "store": "BILLA", "pct": 50.1, "price": 1.99}
+{"date": "2026-12-10", "key": "bipa|silan wascheparfum|30.0Stk", "store": "BIPA", "pct": 50.1, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|eskimo cremissimo|1.0l", "store": "BILLA", "pct": 50.1, "price": 2.49}
+{"date": "2026-12-10", "key": "billa plus|billa immer gut graved lachs|0.1kg", "store": "BILLA PLUS", "pct": 50.1, "price": 2.89}
+{"date": "2026-12-10", "key": "interspar|iglo mehlspeistraum sue knodel|0.4kg", "store": "INTERSPAR", "pct": 50.1, "price": 3.49}
+{"date": "2026-12-10", "key": "billa plus|crosta mollica holzofenpizza imperia|0.419kg", "store": "BILLA PLUS", "pct": 50.1, "price": 3.49}
+{"date": "2026-12-10", "key": "interspar|schloss bockfliess gruner veltliner|0.75l", "store": "INTERSPAR", "pct": 50.1, "price": 4.49}
+{"date": "2026-12-10", "key": "interspar|ferdinand mayr riesling selection|0.75l", "store": "INTERSPAR", "pct": 50.1, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|filippo berio natives olivenol extra|0.75l", "store": "BILLA", "pct": 50.0, "price": 5.24}
+{"date": "2026-12-10", "key": "spar|lindt dubai style schokolade|0.15kg", "store": "SPAR", "pct": 50.0, "price": 4.99}
+{"date": "2026-12-10", "key": "hofer|zuru elektronisches wasserspielzeug|1.0Stk", "store": "HOFER", "pct": 50.0, "price": 4.99}
+{"date": "2026-12-10", "key": "billa|iglo atlantik lachs|0.25kg", "store": "BILLA", "pct": 50.0, "price": 8.49}
+{"date": "2026-12-10", "key": "billa|goldeck gruner veltliner trocken|0.75l", "store": "BILLA", "pct": 50.0, "price": 4.49}
+{"date": "2026-12-10", "key": "billa|tasty cashews black truffle|0.15kg", "store": "BILLA", "pct": 50.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|strongbow apple cider red berries|0.33l", "store": "BILLA", "pct": 50.0, "price": 1.14}
+{"date": "2026-12-10", "key": "billa|strongbow apple cider gold apple|0.33l", "store": "BILLA", "pct": 50.0, "price": 1.14}
+{"date": "2026-12-10", "key": "billa|strongbow rose apple|0.33l", "store": "BILLA", "pct": 50.0, "price": 1.14}
+{"date": "2026-12-10", "key": "billa|piccini chianti riserva docg|0.75l", "store": "BILLA", "pct": 50.0, "price": 4.49}
+{"date": "2026-12-10", "key": "billa|toppits oko frischhaltefolie 20m|20.0Stk", "store": "BILLA", "pct": 50.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|duni servietten be different|20.0Stk", "store": "BILLA", "pct": 50.0, "price": 2.29}
+{"date": "2026-12-10", "key": "billa|fini s feinstes roggenmehl|1.0kg", "store": "BILLA", "pct": 50.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|cecchi chianti classico|0.75l", "store": "BILLA", "pct": 50.0, "price": 6.49}
+{"date": "2026-12-10", "key": "billa|piccini collezione oro toscana rosso|0.75l", "store": "BILLA", "pct": 50.0, "price": 4.49}
+{"date": "2026-12-10", "key": "billa|montelliana prosecco frizzante doc|0.75l", "store": "BILLA", "pct": 50.0, "price": 4.49}
+{"date": "2026-12-10", "key": "billa|folistar frischhaltefolie 60m|1.0Stk", "store": "BILLA", "pct": 50.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|mucki plant protein schokolade|0.5l", "store": "BILLA", "pct": 50.0, "price": 1.24}
+{"date": "2026-12-10", "key": "billa|9 mile vodka|0.7l", "store": "BILLA", "pct": 50.0, "price": 8.99}
+{"date": "2026-12-10", "key": "billa|steiner s locken spatzle lower carb high protein|0.25kg", "store": "BILLA", "pct": 50.0, "price": 1.89}
+{"date": "2026-12-10", "key": "billa|zeronic fresh white gruner veltliner marille alkoholfrei|0.25l", "store": "BILLA", "pct": 50.0, "price": 1.24}
+{"date": "2026-12-10", "key": "billa|zeronic fancy red zweigelt himbeere alkoholfrei|0.25l", "store": "BILLA", "pct": 50.0, "price": 1.24}
+{"date": "2026-12-10", "key": "billa|mucki protein drink vanille|0.5l", "store": "BILLA", "pct": 50.0, "price": 1.24}
+{"date": "2026-12-10", "key": "billa|1664 blanc|0.33l", "store": "BILLA", "pct": 50.0, "price": 1.09}
+{"date": "2026-12-10", "key": "billa|okf aloe vera king traube|0.24l", "store": "BILLA", "pct": 50.0, "price": 0.59}
+{"date": "2026-12-10", "key": "penny|gold wei pralinen|0.12kg", "store": "PENNY", "pct": 50.0, "price": 6.49}
+{"date": "2026-12-10", "key": "penny|lindor tafeln|0.3kg", "store": "PENNY", "pct": 50.0, "price": 4.48}
+{"date": "2026-12-10", "key": "penny|pizzakase|0.2kg", "store": "PENNY", "pct": 50.0, "price": 1.49}
+{"date": "2026-12-10", "key": "penny|mozzarella|0.2kg", "store": "PENNY", "pct": 50.0, "price": 1.49}
+{"date": "2026-12-10", "key": "interspar|muller joghurt mit der ecke|0.14kg", "store": "INTERSPAR", "pct": 50.0, "price": 0.5}
+{"date": "2026-12-10", "key": "spar|muller joghurt mit der ecke|0.14kg", "store": "SPAR", "pct": 50.0, "price": 0.5}
+{"date": "2026-12-10", "key": "penny|puntigamer das bierige bier|0.33l", "store": "PENNY", "pct": 50.0, "price": 0.69}
+{"date": "2026-12-10", "key": "penny|milka kekse|0.15kg", "store": "PENNY", "pct": 49.9, "price": 1.75}
+{"date": "2026-12-10", "key": "billa|milka nikolo alpenmilch|0.18kg", "store": "BILLA", "pct": 49.0, "price": 2.35}
+{"date": "2026-12-10", "key": "billa|milka nikolo mischung|0.241kg", "store": "BILLA", "pct": 49.0, "price": 3.85}
+{"date": "2026-12-10", "key": "billa|hardys shiraz cabernet sauvignon|0.75l", "store": "BILLA", "pct": 49.0, "price": 4.0}
+{"date": "2026-12-10", "key": "billa|fini s feinstes kuchenmehl|1.0kg", "store": "BILLA", "pct": 49.0, "price": 0.95}
+{"date": "2026-12-10", "key": "billa|milka nikolo nuss|0.095kg", "store": "BILLA", "pct": 49.0, "price": 1.8}
+{"date": "2026-12-10", "key": "billa|casali schoko bananen nikolo krampus|0.27kg", "store": "BILLA", "pct": 49.0, "price": 2.0}
+{"date": "2026-12-10", "key": "billa|casali schoko bananen nikolo krampus riegel|0.11kg", "store": "BILLA", "pct": 49.0, "price": 2.0}
+{"date": "2026-12-10", "key": "billa|kinder uberraschungsei adventkalender|0.48kg", "store": "BILLA", "pct": 49.0, "price": 10.0}
+{"date": "2026-12-10", "key": "billa|toblerone adventkalender|0.2kg", "store": "BILLA", "pct": 49.0, "price": 8.5}
+{"date": "2026-12-10", "key": "billa|kalle schwammtuch trocken|5.0Stk", "store": "BILLA", "pct": 49.0, "price": 1.5}
+{"date": "2026-12-10", "key": "billa|kufferle schirmchen nikolo xxl|0.162kg", "store": "BILLA", "pct": 49.0, "price": 6.0}
+{"date": "2026-12-10", "key": "billa|little moons eis mochi honig pistazie|0.192kg", "store": "BILLA", "pct": 49.0, "price": 3.15}
+{"date": "2026-12-10", "key": "billa|gut hardegg rose|0.75l", "store": "BILLA", "pct": 49.0, "price": 4.5}
+{"date": "2026-12-10", "key": "billa|smarties adventkalender|0.194kg", "store": "BILLA", "pct": 49.0, "price": 7.0}
+{"date": "2026-12-10", "key": "billa|little moons eis mochi passion mango|0.192kg", "store": "BILLA", "pct": 49.0, "price": 3.15}
+{"date": "2026-12-10", "key": "billa|kinder mix adventkalender|0.316kg", "store": "BILLA", "pct": 49.0, "price": 7.0}
+{"date": "2026-12-10", "key": "billa|gut hardegg gruner veltliner|0.75l", "store": "BILLA", "pct": 49.0, "price": 4.5}
+{"date": "2026-12-10", "key": "billa|wegenstein cuvee wei|1.0l", "store": "BILLA", "pct": 49.0, "price": 1.5}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender teddy onlinespiel|0.17kg", "store": "BILLA", "pct": 49.0, "price": 8.0}
+{"date": "2026-12-10", "key": "billa|erzherzog johann rose halbtrocken|0.75l", "store": "BILLA", "pct": 49.0, "price": 2.75}
+{"date": "2026-12-10", "key": "billa|milka mini nikolos|0.12kg", "store": "BILLA", "pct": 49.0, "price": 2.5}
+{"date": "2026-12-10", "key": "billa|haribo adventkalender|0.3kg", "store": "BILLA", "pct": 49.0, "price": 6.0}
+{"date": "2026-12-10", "key": "billa|kinder mix adventkalender|0.151kg", "store": "BILLA", "pct": 49.0, "price": 4.0}
+{"date": "2026-12-10", "key": "billa|milka oreo adventkalender|0.284kg", "store": "BILLA", "pct": 49.0, "price": 8.25}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender goldstucke|0.156kg", "store": "BILLA", "pct": 49.0, "price": 8.0}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender weihnachtsmarkt|0.115kg", "store": "BILLA", "pct": 49.0, "price": 5.0}
+{"date": "2026-12-10", "key": "billa|nomoo eis haselnuss nougat|0.195l", "store": "BILLA", "pct": 49.0, "price": 1.8}
+{"date": "2026-12-10", "key": "billa|nomoo eis mango passionsfrucht|0.195l", "store": "BILLA", "pct": 49.0, "price": 1.8}
+{"date": "2026-12-10", "key": "billa|milka favourites adventkalender|0.206kg", "store": "BILLA", "pct": 49.0, "price": 7.5}
+{"date": "2026-12-10", "key": "billa|kitkat adventkalender|0.208kg", "store": "BILLA", "pct": 49.0, "price": 7.0}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender susse botschaften|0.135kg", "store": "BILLA", "pct": 49.0, "price": 6.5}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender weihnachtsbaum|0.221kg", "store": "BILLA", "pct": 49.0, "price": 8.0}
+{"date": "2026-12-10", "key": "billa|yuu n mee garnelen mit tomaten provence sauce|0.33kg", "store": "BILLA", "pct": 49.0, "price": 6.5}
+{"date": "2026-12-10", "key": "billa|nomoo pistazie|0.195l", "store": "BILLA", "pct": 49.0, "price": 1.8}
+{"date": "2026-12-10", "key": "billa|toblerone pralinen vollmilch|0.3kg", "store": "BILLA", "pct": 49.0, "price": 8.0}
+{"date": "2026-12-10", "key": "billa|milka krampus alpenmilch|0.18kg", "store": "BILLA", "pct": 49.0, "price": 2.35}
+{"date": "2026-12-10", "key": "billa|hofbauer nikolo kocher|0.106kg", "store": "BILLA", "pct": 49.0, "price": 4.0}
+{"date": "2026-12-10", "key": "billa|vegavita adventkalender pflanzlich|0.075kg", "store": "BILLA", "pct": 49.0, "price": 1.4}
+{"date": "2026-12-10", "key": "billa|kinder mix adventkalender 3d zug|0.226kg", "store": "BILLA", "pct": 49.0, "price": 5.5}
+{"date": "2026-12-10", "key": "billa|kinder co mix adventkalender white|0.263kg", "store": "BILLA", "pct": 49.0, "price": 6.5}
+{"date": "2026-12-10", "key": "billa|kinder bueno adventkalender|0.181kg", "store": "BILLA", "pct": 49.0, "price": 4.25}
+{"date": "2026-12-10", "key": "billa|nutella adventkalender|0.528kg", "store": "BILLA", "pct": 49.0, "price": 15.0}
+{"date": "2026-12-10", "key": "billa|ferrero prestige adventkalender|0.239kg", "store": "BILLA", "pct": 49.0, "price": 7.5}
+{"date": "2026-12-10", "key": "billa|toblerone praline adventkalender|0.204kg", "store": "BILLA", "pct": 49.0, "price": 8.5}
+{"date": "2026-12-10", "key": "billa|hauswirth nikolo krampus|0.07kg", "store": "BILLA", "pct": 49.0, "price": 1.0}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender winterfreunde|0.135kg", "store": "BILLA", "pct": 49.0, "price": 6.5}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender wichtel|0.146kg", "store": "BILLA", "pct": 49.0, "price": 8.0}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender winter wonderland|0.153kg", "store": "BILLA", "pct": 49.0, "price": 8.0}
+{"date": "2026-12-10", "key": "billa|kufferle nikolo geschenk|0.065kg", "store": "BILLA", "pct": 49.0, "price": 3.5}
+{"date": "2026-12-10", "key": "billa|ferrero raffaello|0.27l", "store": "BILLA", "pct": 49.0, "price": 2.65}
+{"date": "2026-12-10", "key": "billa|ferrero rocher 3er|0.27l", "store": "BILLA", "pct": 49.0, "price": 2.65}
+{"date": "2026-12-10", "key": "billa|nomoo matcha berry swirl|0.195l", "store": "BILLA", "pct": 49.0, "price": 1.8}
+{"date": "2026-12-10", "key": "billa|lindt adventkalender weihnachtszauber|0.115kg", "store": "BILLA", "pct": 49.0, "price": 5.0}
+{"date": "2026-12-10", "key": "billa|vegavita bio nikolo vegan|0.15kg", "store": "BILLA", "pct": 49.0, "price": 2.75}
+{"date": "2026-12-10", "key": "billa|billa mini nikolo 5er|0.06kg", "store": "BILLA", "pct": 49.0, "price": 1.0}
+{"date": "2026-12-10", "key": "billa|billa bio nikolo|0.15kg", "store": "BILLA", "pct": 49.0, "price": 2.75}
+{"date": "2026-12-10", "key": "billa|osolio fit4life|0.75l", "store": "BILLA", "pct": 49.0, "price": 2.5}
+{"date": "2026-12-10", "key": "billa|pacific brace shiraz cabernet sauvignon|0.75l", "store": "BILLA", "pct": 49.0, "price": 2.25}
+{"date": "2026-12-10", "key": "billa|milka snow mix adventkalender|0.186kg", "store": "BILLA", "pct": 49.0, "price": 7.5}
+{"date": "2026-12-10", "key": "hofer|danone fruchtzwerge|0.4kg", "store": "HOFER", "pct": 48.2, "price": 1.29}
+{"date": "2026-12-10", "key": "billa|reisetbauer blue gin|0.7l", "store": "BILLA", "pct": 48.0, "price": 20.35}
+{"date": "2026-12-10", "key": "billa|rio mare thunfisch pesto mandeln kase|0.13kg", "store": "BILLA", "pct": 47.0, "price": 1.99}
+{"date": "2026-12-10", "key": "lidl|zipfer marzen|10.0l", "store": "Lidl", "pct": 46.5, "price": 13.8}
+{"date": "2026-12-10", "key": "penny|waldquelle frucht|1.0l", "store": "PENNY", "pct": 46.5, "price": 0.69}
+{"date": "2026-12-10", "key": "billa|d aucy linsen|0.285kg", "store": "BILLA", "pct": 46.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|hengstenberg vinaigrette schalotten|0.36l", "store": "BILLA", "pct": 46.0, "price": 1.99}
+{"date": "2026-12-10", "key": "lidl|nescafe classic|0.2kg", "store": "Lidl", "pct": 44.9, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|schardinger formil h milch|1.0l", "store": "BILLA", "pct": 44.7, "price": 0.89}
+{"date": "2026-12-10", "key": "billa plus|schardinger formil h milch|1.0l", "store": "BILLA PLUS", "pct": 44.7, "price": 0.89}
+{"date": "2026-12-10", "key": "spar|schardinger formil h vollmilch|1.0l", "store": "SPAR", "pct": 44.7, "price": 0.89}
+{"date": "2026-12-10", "key": "interspar|schardinger formil h leichtmilch|1.0l", "store": "INTERSPAR", "pct": 44.7, "price": 0.89}
+{"date": "2026-12-10", "key": "penny|schardinger schlagobers|0.25l", "store": "PENNY", "pct": 44.7, "price": 0.99}
+{"date": "2026-12-10", "key": "lagerhaus|zipfer marzen|10.0l", "store": "Lagerhaus", "pct": 44.4, "price": 15.8}
+{"date": "2026-12-10", "key": "lidl|desperados original|1.98l", "store": "Lidl", "pct": 44.2, "price": 5.99}
+{"date": "2026-12-10", "key": "billa|d aucy sojabohnen|0.11kg", "store": "BILLA", "pct": 44.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|d aucy dinkel|0.11kg", "store": "BILLA", "pct": 44.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|nuts bienenwachs sandwichbeutel 2 teilig|2.0Stk", "store": "BILLA", "pct": 44.0, "price": 9.99}
+{"date": "2026-12-10", "key": "billa|palmolive flussigseife hygiene plus sensitive|0.3l", "store": "BILLA", "pct": 44.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|palmolive flussigseife aquarium|0.3l", "store": "BILLA", "pct": 44.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|palmolive flussigseife milch honig|0.3l", "store": "BILLA", "pct": 44.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|palmolive flussigseife hygiene|0.3l", "store": "BILLA", "pct": 44.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|ja naturlich cranberries|0.15kg", "store": "BILLA", "pct": 44.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|extra|0.15kg", "store": "PENNY", "pct": 44.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|waldquelle mineralwasser|0.5l", "store": "PENNY", "pct": 43.5, "price": 0.39}
+{"date": "2026-12-10", "key": "penny|tassimo kapseln|0.164kg", "store": "PENNY", "pct": 43.0, "price": 4.49}
+{"date": "2026-12-10", "key": "billa|tesa kleiderroller|3.0Stk", "store": "BILLA", "pct": 42.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|schwechater bier|0.5l", "store": "BILLA", "pct": 42.0, "price": 0.79}
+{"date": "2026-12-10", "key": "billa|schwechater alkoholfrei|0.5l", "store": "BILLA", "pct": 42.0, "price": 0.79}
+{"date": "2026-12-10", "key": "penny|gewurzbeutel|1.0Stk", "store": "PENNY", "pct": 42.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|wiener wurst|0.15kg", "store": "PENNY", "pct": 42.0, "price": 1.49}
+{"date": "2026-12-10", "key": "penny|schwarzwalder kirschtorte|1.4kg", "store": "PENNY", "pct": 42.0, "price": 9.99}
+{"date": "2026-12-10", "key": "penny|sachertorte|1.0kg", "store": "PENNY", "pct": 42.0, "price": 9.99}
+{"date": "2026-12-10", "key": "interspar|julius meinl prasident|0.5kg", "store": "INTERSPAR", "pct": 41.7, "price": 6.99}
+{"date": "2026-12-10", "key": "maximarkt|julius meinl prasident|0.5kg", "store": "Maximarkt", "pct": 41.7, "price": 6.99}
+{"date": "2026-12-10", "key": "eurospar|tann schweinsschnitzel|1.0kg", "store": "EUROSPAR", "pct": 41.7, "price": 6.99}
+{"date": "2026-12-10", "key": "interspar|tann schweinsschnitzel|1.0kg", "store": "INTERSPAR", "pct": 41.7, "price": 6.99}
+{"date": "2026-12-10", "key": "spar|tann schweinsschnitzel|1.0kg", "store": "SPAR", "pct": 41.7, "price": 6.99}
+{"date": "2026-12-10", "key": "adeg nahversorger|memer tee|16.0Stk", "store": "ADEG Nahversorger", "pct": 41.3, "price": 1.99}
+{"date": "2026-12-10", "key": "adeg aktiv|memer tee|20.0Stk", "store": "ADEG Aktiv", "pct": 41.3, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|pesendorfer saurer apfel|0.2kg", "store": "BILLA", "pct": 41.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|pesendorfer kokos chunks|0.2kg", "store": "BILLA", "pct": 41.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|eigold teigwaren|0.5kg", "store": "PENNY", "pct": 41.0, "price": 1.39}
+{"date": "2026-12-10", "key": "penny|kornbaguette|0.25kg", "store": "PENNY", "pct": 41.0, "price": 0.99}
+{"date": "2026-12-10", "key": "penny|schokolade haselnuss|0.5l", "store": "PENNY", "pct": 41.0, "price": 9.99}
+{"date": "2026-12-10", "key": "penny|lebkuchen|0.5l", "store": "PENNY", "pct": 41.0, "price": 9.99}
+{"date": "2026-12-10", "key": "penny|irish cream|0.7l", "store": "PENNY", "pct": 41.0, "price": 9.99}
+{"date": "2026-12-10", "key": "lidl|bio speisekurbis butternuss|1.0kg", "store": "Lidl", "pct": 40.8, "price": 1.0}
+{"date": "2026-12-10", "key": "penny|jacobs caffe crema|1.0kg", "store": "PENNY", "pct": 40.8, "price": 15.99}
+{"date": "2026-12-10", "key": "billa|frierss karntner bauernschinken|0.1kg", "store": "BILLA", "pct": 40.8, "price": 1.89}
+{"date": "2026-12-10", "key": "penny|heineken bier|0.33l", "store": "PENNY", "pct": 40.7, "price": 0.99}
+{"date": "2026-12-10", "key": "interspar|spar natur pur bio gurken|1.0Stk", "store": "INTERSPAR", "pct": 40.3, "price": 0.83}
+{"date": "2026-12-10", "key": "billa plus|pinzgau milch teebutter|0.25kg", "store": "BILLA PLUS", "pct": 40.2, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|nom teebutter|0.25kg", "store": "BILLA", "pct": 40.2, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|puten extrawurst|0.1kg", "store": "BILLA", "pct": 40.2, "price": 1.19}
+{"date": "2026-12-10", "key": "billa|extrawurst|0.1kg", "store": "BILLA", "pct": 40.2, "price": 1.19}
+{"date": "2026-12-10", "key": "adeg aktiv|coca cola cola|1.0l", "store": "ADEG Aktiv", "pct": 40.2, "price": 1.19}
+{"date": "2026-12-10", "key": "spar|spar natur pur bio apfelsaft|1.0l", "store": "SPAR", "pct": 40.2, "price": 1.49}
+{"date": "2026-12-10", "key": "interspar|jacobs monarch|0.5kg", "store": "INTERSPAR", "pct": 40.0, "price": 8.99}
+{"date": "2026-12-10", "key": "billa|ti flair servietten bon appetit|20.0Stk", "store": "BILLA", "pct": 40.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|frierss bauernschinken karnten|1.0kg", "store": "BILLA", "pct": 40.0, "price": 18.9}
+{"date": "2026-12-10", "key": "billa|il conte di roma kapern|0.065kg", "store": "BILLA", "pct": 40.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|puten extrawurst|1.0kg", "store": "BILLA", "pct": 40.0, "price": 11.9}
+{"date": "2026-12-10", "key": "billa|puten pikantwurst|1.0kg", "store": "BILLA", "pct": 40.0, "price": 11.9}
+{"date": "2026-12-10", "key": "billa|fair zum tier extrawurst|1.0kg", "store": "BILLA", "pct": 40.0, "price": 11.9}
+{"date": "2026-12-10", "key": "billa|fair zum tier extrawurst pikant|1.0kg", "store": "BILLA", "pct": 40.0, "price": 11.9}
+{"date": "2026-12-10", "key": "penny|eissalat|1.0Stk", "store": "PENNY", "pct": 40.0, "price": 0.89}
+{"date": "2026-12-10", "key": "penny|caffe crema|1.0kg", "store": "PENNY", "pct": 40.0, "price": 15.99}
+{"date": "2026-12-10", "key": "penny|kapsel kaffeemaschine rot|1.0Stk", "store": "PENNY", "pct": 40.0, "price": 29.0}
+{"date": "2026-12-10", "key": "penny|kapsel kaffeemaschine schwarz|1.0Stk", "store": "PENNY", "pct": 40.0, "price": 29.0}
+{"date": "2026-12-10", "key": "penny|kapsel kaffeemaschine wei|1.0Stk", "store": "PENNY", "pct": 40.0, "price": 29.0}
+{"date": "2026-12-10", "key": "penny|scotch whisky|0.7l", "store": "PENNY", "pct": 40.0, "price": 11.99}
+{"date": "2026-12-10", "key": "lagerhaus|kaiser fasstyp|10.0l", "store": "Lagerhaus", "pct": 39.7, "price": 15.8}
+{"date": "2026-12-10", "key": "billa plus|almo schnitzelfleisch|1.0kg", "store": "BILLA PLUS", "pct": 39.3, "price": 16.99}
+{"date": "2026-12-10", "key": "xxxlutz|silit topf set alicante|5.0Stk", "store": "XXXLutz", "pct": 39.1, "price": 109.0}
+{"date": "2026-12-10", "key": "maximarkt|pfanner saft|1.0l", "store": "Maximarkt", "pct": 38.6, "price": 1.59}
+{"date": "2026-12-10", "key": "interspar|schardinger formil h vollmilch|1.0l", "store": "INTERSPAR", "pct": 38.5, "price": 0.99}
+{"date": "2026-12-10", "key": "hofer|back box hausbrot|1.0kg", "store": "HOFER", "pct": 38.5, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|pfanni kartoffelpuree|0.24kg", "store": "BILLA", "pct": 38.1, "price": 1.85}
+{"date": "2026-12-10", "key": "billa|milka von herzen haselnusscreme|0.11kg", "store": "BILLA", "pct": 38.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo polar dorsch knusperhulle|0.3kg", "store": "BILLA", "pct": 38.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|milka dankeschon milchcreme|0.11kg", "store": "BILLA", "pct": 38.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|milka i love milka erdbeer|0.11kg", "store": "BILLA", "pct": 38.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|milka fur dich pralines|0.11kg", "store": "BILLA", "pct": 38.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo goldschatz kase|0.3kg", "store": "BILLA", "pct": 38.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|milka hauchzarte herzen alpenmilch|0.13kg", "store": "BILLA", "pct": 38.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|pfanni beilagen kartoffel puree|0.24kg", "store": "BILLA", "pct": 38.0, "price": 1.85}
+{"date": "2026-12-10", "key": "billa|milka alles gute a la dessert au chocolat|0.11kg", "store": "BILLA", "pct": 38.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo knusper abenteuer|0.352kg", "store": "BILLA", "pct": 38.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|iglo fisch n rosti|0.3kg", "store": "BILLA", "pct": 38.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|milka happy birthday|0.11kg", "store": "BILLA", "pct": 38.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|carta blanca|0.7l", "store": "PENNY", "pct": 38.0, "price": 10.99}
+{"date": "2026-12-10", "key": "penny|wiener zucker feinkristallzucker|1.0kg", "store": "PENNY", "pct": 37.7, "price": 0.99}
+{"date": "2026-12-10", "key": "interspar|fackelmann chefkoch pfannen munchen|1.0Stk", "store": "INTERSPAR", "pct": 37.5, "price": 24.99}
+{"date": "2026-12-10", "key": "billa|bull s eye bbq sauce steakhouse|0.3l", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|iglo farmers gemuse|0.65kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo zarte mischung|0.7kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo junges sommergemuse|0.7kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo buntes gemuse trio|0.65kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|gautier muckstein haselnuss spirituose|0.7l", "store": "BILLA", "pct": 37.0, "price": 4.99}
+{"date": "2026-12-10", "key": "billa|rio mare thunfisch in olivenol|0.16kg", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|iglo 3 rosen mischung|0.55kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|rio mare thunfisch natur|0.16kg", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|rio mare perpasta knoblauch chili|0.16kg", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|rio mare per pasta thunfisch alla puttanesca|0.16kg", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|iglo blattspinat zwutschgerl|0.65kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo steak mix|0.58kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo broccoli|0.6kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|billa genusswelt manuka honig|0.225kg", "store": "BILLA", "pct": 37.0, "price": 14.99}
+{"date": "2026-12-10", "key": "billa|monogram zwetschke edelbrand|0.7l", "store": "BILLA", "pct": 37.0, "price": 21.9}
+{"date": "2026-12-10", "key": "billa|rio mare thunfisch filod olio msc|0.12kg", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|iglo erbsen|0.7kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo ganze fisolen|0.65kg", "store": "BILLA", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|rio mare per pasta thunfisch all arrabbiata|0.16kg", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|rio mare thunfisch in olivenol mit chili|0.13kg", "store": "BILLA", "pct": 37.0, "price": 2.49}
+{"date": "2026-12-10", "key": "penny|wurzmischung|0.5kg", "store": "PENNY", "pct": 37.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|ofen grillerdapfel|1.5kg", "store": "PENNY", "pct": 37.0, "price": 1.49}
+{"date": "2026-12-10", "key": "penny|raclette scheiben|0.15kg", "store": "PENNY", "pct": 37.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|feinkristallzucker|1.0kg", "store": "PENNY", "pct": 37.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|iglo rotkraut|0.6kg", "store": "BILLA", "pct": 36.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|eduscho gala nr 1 ganze bohne|0.5kg", "store": "BILLA", "pct": 36.0, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|eduscho gala nr 1 gemahlen|0.5kg", "store": "BILLA", "pct": 36.0, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|stiegl paracelsus bio zwickl 6x|3.0l", "store": "BILLA", "pct": 36.0, "price": 5.94}
+{"date": "2026-12-10", "key": "billa|iglo backrohr kartoffelpuffer|0.6kg", "store": "BILLA", "pct": 36.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|stiegl weisse 6x|3.0l", "store": "BILLA", "pct": 36.0, "price": 5.94}
+{"date": "2026-12-10", "key": "billa|iglo backrohr mini rosti|0.6kg", "store": "BILLA", "pct": 36.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|iglo erdapfel dippers|0.5kg", "store": "BILLA", "pct": 36.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|iglo schinken kase erdapfeltascherl|0.3kg", "store": "BILLA", "pct": 36.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|iglo frischkase erdapfeltascherl|0.3kg", "store": "BILLA", "pct": 36.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|iglo backrohr rostinchen|0.65kg", "store": "BILLA", "pct": 36.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|stiegl alkoholfrei 6x|3.0l", "store": "BILLA", "pct": 36.0, "price": 5.94}
+{"date": "2026-12-10", "key": "penny|kasekrainer|0.7kg", "store": "PENNY", "pct": 36.0, "price": 5.99}
+{"date": "2026-12-10", "key": "penny|prosecco doc spumante|0.75l", "store": "PENNY", "pct": 36.0, "price": 3.19}
+{"date": "2026-12-10", "key": "spar|barilla collezione|0.4kg", "store": "SPAR", "pct": 35.4, "price": 1.48}
+{"date": "2026-12-10", "key": "hofer|datteltomaten|0.5kg", "store": "HOFER", "pct": 35.2, "price": 1.29}
+{"date": "2026-12-10", "key": "billa|billa vanille eis|1.0l", "store": "BILLA", "pct": 35.0, "price": 2.59}
+{"date": "2026-12-10", "key": "billa|billa himbeer zitrone erdbeer eis|1.0l", "store": "BILLA", "pct": 35.0, "price": 2.59}
+{"date": "2026-12-10", "key": "billa|jacobs cronat gold|0.2kg", "store": "BILLA", "pct": 35.0, "price": 8.99}
+{"date": "2026-12-10", "key": "billa|jacobs cronat kraftig|0.2kg", "store": "BILLA", "pct": 35.0, "price": 8.99}
+{"date": "2026-12-10", "key": "billa|billa kaffee vanille eis|1.0l", "store": "BILLA", "pct": 35.0, "price": 2.59}
+{"date": "2026-12-10", "key": "billa|milka strawberry cheesecake 3er|0.27l", "store": "BILLA", "pct": 35.0, "price": 3.24}
+{"date": "2026-12-10", "key": "billa|milka vanilla chocolate swirl 3er|0.27l", "store": "BILLA", "pct": 35.0, "price": 3.24}
+{"date": "2026-12-10", "key": "billa|eskimo cremissimo salted caramel|0.825l", "store": "BILLA", "pct": 35.0, "price": 3.89}
+{"date": "2026-12-10", "key": "billa|ottakringer bio zwickl hell|0.5l", "store": "BILLA", "pct": 35.0, "price": 0.96}
+{"date": "2026-12-10", "key": "billa|ottakringer wiener gmischtes|0.5l", "store": "BILLA", "pct": 35.0, "price": 0.96}
+{"date": "2026-12-10", "key": "billa|hitschies saure drachenzungen ice cream|0.46l", "store": "BILLA", "pct": 35.0, "price": 3.89}
+{"date": "2026-12-10", "key": "billa|ottakringer wiener spezial|0.5l", "store": "BILLA", "pct": 35.0, "price": 0.96}
+{"date": "2026-12-10", "key": "penny|kakaomilch|1.0l", "store": "PENNY", "pct": 35.0, "price": 1.29}
+{"date": "2026-12-10", "key": "eurospar|joya bio hafer drink|1.0l", "store": "EUROSPAR", "pct": 34.9, "price": 1.49}
+{"date": "2026-12-10", "key": "interspar|joya dream frische drinks|1.0l", "store": "INTERSPAR", "pct": 34.9, "price": 1.49}
+{"date": "2026-12-10", "key": "interspar|spar natur pur bio gentilina|1.0Stk", "store": "INTERSPAR", "pct": 34.9, "price": 1.49}
+{"date": "2026-12-10", "key": "penny|schwechater bier|10.0l", "store": "PENNY", "pct": 34.7, "price": 12.8}
+{"date": "2026-12-10", "key": "hofer|bananen|1.0kg", "store": "HOFER", "pct": 34.3, "price": 1.11}
+{"date": "2026-12-10", "key": "interspar|spar natur pur bio kornsemmel|1.0Stk", "store": "INTERSPAR", "pct": 34.1, "price": 0.56}
+{"date": "2026-12-10", "key": "spar|spar natur pur bio kornsemmel|1.0Stk", "store": "SPAR", "pct": 34.1, "price": 0.56}
+{"date": "2026-12-10", "key": "billa plus|karntnermilch drautaler|0.65kg", "store": "BILLA PLUS", "pct": 34.1, "price": 5.99}
+{"date": "2026-12-10", "key": "interspar|schwechater bier|10.0l", "store": "INTERSPAR", "pct": 34.0, "price": 12.8}
+{"date": "2026-12-10", "key": "spar|schwechater bier|10.0l", "store": "SPAR", "pct": 34.0, "price": 12.8}
+{"date": "2026-12-10", "key": "billa|rio mare insalatissime mexico|0.16kg", "store": "BILLA", "pct": 34.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|rio mare insalatissime bohnen|0.16kg", "store": "BILLA", "pct": 34.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|rio mare insalatissime linsen|0.16kg", "store": "BILLA", "pct": 34.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|nestle pirulo strawberry|0.365l", "store": "BILLA", "pct": 34.0, "price": 3.57}
+{"date": "2026-12-10", "key": "billa|rio mare insalatissime kichererbsen|0.16kg", "store": "BILLA", "pct": 34.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|aeterna ollicht|1.0Stk", "store": "BILLA", "pct": 34.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|rio mare insalatissime cous cous|0.16kg", "store": "BILLA", "pct": 34.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|ja naturlich bio knabbermix|0.125kg", "store": "BILLA", "pct": 34.0, "price": 2.49}
+{"date": "2026-12-10", "key": "billa|nestle pirulo fruit explosion|0.252l", "store": "BILLA", "pct": 34.0, "price": 3.57}
+{"date": "2026-12-10", "key": "billa|sirius camembert 45|0.3kg", "store": "BILLA", "pct": 34.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|rio mare insalatissime toscana|0.16kg", "store": "BILLA", "pct": 34.0, "price": 2.49}
+{"date": "2026-12-10", "key": "penny|abflussreiniger|1.0l", "store": "PENNY", "pct": 34.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|bier2|10.0l", "store": "PENNY", "pct": 34.0, "price": 12.8}
+{"date": "2026-12-10", "key": "penny|apfel|2.0kg", "store": "PENNY", "pct": 34.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa plus|ja naturlich sportweckerl|0.084kg", "store": "BILLA PLUS", "pct": 34.0, "price": 0.66}
+{"date": "2026-12-10", "key": "interspar|spar mineralwasser|1.5l", "store": "INTERSPAR", "pct": 33.9, "price": 0.39}
+{"date": "2026-12-10", "key": "spar|spar mineralwasser|1.5l", "store": "SPAR", "pct": 33.9, "price": 0.39}
+{"date": "2026-12-10", "key": "lidl|milbona knusperjoghurt|0.175kg", "store": "Lidl", "pct": 33.9, "price": 0.43}
+{"date": "2026-12-10", "key": "adeg nahversorger|romerquelle mineralwasser|1.0l", "store": "ADEG Nahversorger", "pct": 33.7, "price": 0.59}
+{"date": "2026-12-10", "key": "adeg aktiv|romerquelle mineralwasser|1.0l", "store": "ADEG Aktiv", "pct": 33.7, "price": 0.59}
+{"date": "2026-12-10", "key": "adeg nahversorger|romerquelle mineralwasser|1.5l", "store": "ADEG Nahversorger", "pct": 33.7, "price": 0.63}
+{"date": "2026-12-10", "key": "adeg aktiv|romerquelle mineralwasser|1.5l", "store": "ADEG Aktiv", "pct": 33.7, "price": 0.63}
+{"date": "2026-12-10", "key": "interspar|salzburg milch almfrischkase|0.15kg", "store": "INTERSPAR", "pct": 33.7, "price": 1.32}
+{"date": "2026-12-10", "key": "billa plus|nom pro protein skyr|0.5kg", "store": "BILLA PLUS", "pct": 33.7, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka schokolade|0.09kg", "store": "BILLA", "pct": 33.7, "price": 1.32}
+{"date": "2026-12-10", "key": "lidl|burg schoneck sekt|0.75l", "store": "Lidl", "pct": 33.7, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|ja naturlich bio roggen pur weckerl|1.0Stk", "store": "BILLA", "pct": 33.6, "price": 0.75}
+{"date": "2026-12-10", "key": "billa|maresi das original|0.5l", "store": "BILLA", "pct": 33.6, "price": 1.76}
+{"date": "2026-12-10", "key": "lidl|salatherzen|2.0Stk", "store": "Lidl", "pct": 33.6, "price": 0.99}
+{"date": "2026-12-10", "key": "hofer|eisbergsalat|1.0Stk", "store": "HOFER", "pct": 33.6, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|zipfer bier 0 0|3.0l", "store": "BILLA", "pct": 33.6, "price": 5.94}
+{"date": "2026-12-10", "key": "billa plus|milka choco cookies|0.168kg", "store": "BILLA PLUS", "pct": 33.5, "price": 2.32}
+{"date": "2026-12-10", "key": "hofer|manner eierbiskotten|0.2kg", "store": "HOFER", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|de beukelaer prinzenrolle|0.188kg", "store": "PENNY", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "lidl|wiesentaler feine extrawurst|0.5kg", "store": "Lidl", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "lidl|dulano selection schwarzwalder schinken|0.2kg", "store": "Lidl", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "eurospar|spar kartoffelprodukte|0.6kg", "store": "EUROSPAR", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "spar|spar kartoffelprodukte|0.75kg", "store": "SPAR", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "spar|spar kartoffelprodukte|0.3kg", "store": "SPAR", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "hofer|dr oetker bistro baguette|0.25kg", "store": "HOFER", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "interspar|hohes c plus eisen|0.75l", "store": "INTERSPAR", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "maximarkt|hohes c fruchtsaft|0.75l", "store": "Maximarkt", "pct": 33.4, "price": 1.99}
+{"date": "2026-12-10", "key": "lidl|ferrero giotto|0.154kg", "store": "Lidl", "pct": 33.4, "price": 2.99}
+{"date": "2026-12-10", "key": "spar|hohes c multivitaminsaft|0.75l", "store": "SPAR", "pct": 33.4, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|willi dungl bio tee gute laune|20.0Stk", "store": "BILLA", "pct": 33.4, "price": 3.19}
+{"date": "2026-12-10", "key": "hofer|golden seafood lachsfilet|0.25kg", "store": "HOFER", "pct": 33.4, "price": 3.99}
+{"date": "2026-12-10", "key": "hofer|rio mare thunfischfilets|0.32kg", "store": "HOFER", "pct": 33.4, "price": 3.99}
+{"date": "2026-12-10", "key": "penny|ferrero nutella eisbecher|0.47l", "store": "PENNY", "pct": 33.4, "price": 3.99}
+{"date": "2026-12-10", "key": "penny|die weinmacher wein|0.75l", "store": "PENNY", "pct": 33.4, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|billa immer gut lachs|0.25kg", "store": "BILLA", "pct": 33.4, "price": 4.99}
+{"date": "2026-12-10", "key": "penny|julius meinl der klassiker|0.5kg", "store": "PENNY", "pct": 33.4, "price": 5.99}
+{"date": "2026-12-10", "key": "eurospar|simpex basic edelstahl topfe|1.0Stk", "store": "EUROSPAR", "pct": 33.4, "price": 9.99}
+{"date": "2026-12-10", "key": "interspar|simpex professional granitec pfannen|1.0Stk", "store": "INTERSPAR", "pct": 33.4, "price": 9.99}
+{"date": "2026-12-10", "key": "lidl|julius meinl prasident|0.5kg", "store": "Lidl", "pct": 33.4, "price": 7.99}
+{"date": "2026-12-10", "key": "interspar|nescafe gold loskaffee|0.2kg", "store": "INTERSPAR", "pct": 33.4, "price": 10.99}
+{"date": "2026-12-10", "key": "spar|nescafe gold|0.2kg", "store": "SPAR", "pct": 33.4, "price": 10.99}
+{"date": "2026-12-10", "key": "interspar|philips wasserkocher hd9411 00|1.0Stk", "store": "INTERSPAR", "pct": 33.3, "price": 29.99}
+{"date": "2026-12-10", "key": "interspar|vorarlbergmilch landle raclette|0.3kg", "store": "INTERSPAR", "pct": 33.3, "price": 3.66}
+{"date": "2026-12-10", "key": "billa plus|danone fruchtzwerge go|0.07kg", "store": "BILLA PLUS", "pct": 33.3, "price": 0.56}
+{"date": "2026-12-10", "key": "billa|ja naturlich bio dinkelvollkornweckerl|0.1kg", "store": "BILLA", "pct": 33.3, "price": 0.9}
+{"date": "2026-12-10", "key": "spar|mazola maiskeimol|0.5l", "store": "SPAR", "pct": 33.3, "price": 2.66}
+{"date": "2026-12-10", "key": "penny|winvino meine weine mein veltliner|0.75l", "store": "PENNY", "pct": 33.3, "price": 2.66}
+{"date": "2026-12-10", "key": "adeg nahversorger|rauch happy day orangensaft|1.0l", "store": "ADEG Nahversorger", "pct": 33.3, "price": 1.86}
+{"date": "2026-12-10", "key": "adeg aktiv|rauch happy day orangensaft|1.0l", "store": "ADEG Aktiv", "pct": 33.3, "price": 1.86}
+{"date": "2026-12-10", "key": "lidl|allini asti spumante|0.75l", "store": "Lidl", "pct": 33.3, "price": 3.33}
+{"date": "2026-12-10", "key": "spar|efko feinkostsalate|0.2kg", "store": "SPAR", "pct": 33.2, "price": 1.93}
+{"date": "2026-12-10", "key": "billa|iglo pazifischer polar dorsch paniert|0.4kg", "store": "BILLA", "pct": 33.0, "price": 5.99}
+{"date": "2026-12-10", "key": "billa|efko putasalat|0.67kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|efko rote ruben salat|0.67kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel sudtiroler bauernsuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|efko delikatess gurken|0.67kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|efko bohnensalat|0.67kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|kotanyi ingwer gemahlen|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kotanyi cardamom gemahlen|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|cafe hag gemahlen|0.5kg", "store": "BILLA", "pct": 33.0, "price": 9.99}
+{"date": "2026-12-10", "key": "billa|inzersdorfer bohnengulasch|0.4kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|maresi leicht|0.47l", "store": "BILLA", "pct": 33.0, "price": 1.76}
+{"date": "2026-12-10", "key": "billa|kelly s erdnuss snips|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s donuts peanut caramel|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|inzersdorfer erdapfelgulasch|0.4kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|milka caramel|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|kotanyi nelken gemahlen|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kotanyi zimt ganz|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kotanyi nelken ganz|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kotanyi zimt gemahlen|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|bonne maman maronencreme|0.37kg", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|bonne maman caramelcreme|0.38kg", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|prinzen rolle cremys|0.172kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s chips classic gesalzen|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s chips paprika|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s chips ketchup|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s chips sour cream|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s chips salt and vinegar|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s chips knoblauch|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|milka soft moo|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.36}
+{"date": "2026-12-10", "key": "billa|oreo golden rolle|0.154kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips roasted spare ribs|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|billa thunfisch steaks|0.25kg", "store": "BILLA", "pct": 33.0, "price": 4.99}
+{"date": "2026-12-10", "key": "billa|peppersweet krauter der provence die kasemacher|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|maggi magic asia noodle cup chicken taste|0.063kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|maggi magic asia noodle cup curry|0.063kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|maggi magic asia noodle cup duck taste|0.063kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka cookies sensations schoko|0.156kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|iglo scholle paniert|0.25kg", "store": "BILLA", "pct": 33.0, "price": 6.99}
+{"date": "2026-12-10", "key": "billa|iglo scholle mullerin|0.25kg", "store": "BILLA", "pct": 33.0, "price": 6.99}
+{"date": "2026-12-10", "key": "billa|lindt lindor tafel pistazie|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|iglo polar dorsch natur|0.4kg", "store": "BILLA", "pct": 33.0, "price": 5.99}
+{"date": "2026-12-10", "key": "billa|bonne maman marille konfiture|0.37kg", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|bonne maman erdbeer konfiture|0.37kg", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|bonne maman pfirsich konfiture|0.37kg", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|bonne maman brombeer konfiture|0.37kg", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|milka choc choc|0.175kg", "store": "BILLA", "pct": 33.0, "price": 2.36}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel gulaschsuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel leberknodelsuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel debreziner wurstelsuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|efko fisolensalat|0.65kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|maggi magic asia saucy noodls teriyaki cup|0.075kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|maggi magic asia saucy noodles sweet chili cup|0.075kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|maggi magic asia saucy noodles sesame chicken cup|0.075kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|ehrmann high protein vanille pudding|0.2kg", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|ehrmann high protein schoko pudding|0.2kg", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel serbische bohnensuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|kelly s popcornchips salz|0.14kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|gosser naturradler alkoholfrei 6x0 5|3.0l", "store": "BILLA", "pct": 33.0, "price": 5.94}
+{"date": "2026-12-10", "key": "billa|kelly s popcornchips cheese|0.14kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kotanyi hausbrot gewurzmischung|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel kartoffelsuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|recheis goldmarke buchstaben|0.25kg", "store": "BILLA", "pct": 33.0, "price": 1.07}
+{"date": "2026-12-10", "key": "billa|milka choco brownie|0.15kg", "store": "BILLA", "pct": 33.0, "price": 2.36}
+{"date": "2026-12-10", "key": "billa|inzersdorfer chili con carne|0.4kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|yo himbeer sirup|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|yo himbeer zitrone sirup|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|yo sirup schwarze ribisel|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|lindt lindor milch tafel|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|nativa green tea lemon|1.0l", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|yo waldbeeren sirup|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|yo sirup erdbeere|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel bohnen speck suppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|iglo polar dorsch mullerin|0.3kg", "store": "BILLA", "pct": 33.0, "price": 5.99}
+{"date": "2026-12-10", "key": "billa|lindt lindor noir tafel|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lindt lindor wei tafel|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kotanyi apfelstrudel gewurzzubereitung|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|chateau sainte jeanne corbieres aoc|0.75l", "store": "BILLA", "pct": 33.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|milka cookies sensations oreo|0.156kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|cafe hag ganze bohne|0.5kg", "store": "BILLA", "pct": 33.0, "price": 9.99}
+{"date": "2026-12-10", "key": "billa|leibniz pick up choco|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|leibniz pick up choco milch|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|iglo polar dorsch serbische art|0.3kg", "store": "BILLA", "pct": 33.0, "price": 5.99}
+{"date": "2026-12-10", "key": "billa|iglo brezel fischstabchen|0.364kg", "store": "BILLA", "pct": 33.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel kraftige rindsuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|peppersweet mit frischkase die kasemacher|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|yellobell mit frischkase|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|inzersdorfer bohnen mit speck|0.4kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|inzersdorfer linsen mit speck|0.4kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|inzersdorfer weinbeuschel|0.4kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|efko fitness salat|0.65kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|milka choco wafer|0.15kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|lindor tafel salted caramel|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|efko kartoffelsalat mit mayonnaise|0.7kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|oreo original rolle|0.154kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|maggi magic asia noodle cup beef taste|0.063kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|ehrmann high protein haselnuss pudding|0.2kg", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|milka dessert au chocolat|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka choco cookies|0.168kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|gosser naturradler 6x|3.0l", "store": "BILLA", "pct": 33.0, "price": 5.94}
+{"date": "2026-12-10", "key": "billa|lorenz naturals salz|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|yo sirup holunderblute|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|kelly s chips sweet paprika|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|efko karottensalat pur|0.65kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|maggi magic asia instant nudeln rind|0.062kg", "store": "BILLA", "pct": 33.0, "price": 0.86}
+{"date": "2026-12-10", "key": "billa|milka joghurt|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|yo ohne zucker sirup holunder|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|yo ohne zucker sirup himbeer zitrone|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|oreo double creme rolle|0.157kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|kelly s jumpys paprika|0.075kg", "store": "BILLA", "pct": 33.0, "price": 1.66}
+{"date": "2026-12-10", "key": "billa|kelly s jumpys sour cream|0.075kg", "store": "BILLA", "pct": 33.0, "price": 1.66}
+{"date": "2026-12-10", "key": "billa|kelly s ofen chips paprika|0.125kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|kelly s ofen chips sour cream|0.125kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|billa lachs mariniert limette ingwer chili|0.25kg", "store": "BILLA", "pct": 33.0, "price": 4.99}
+{"date": "2026-12-10", "key": "billa|maresi original|0.472l", "store": "BILLA", "pct": 33.0, "price": 1.76}
+{"date": "2026-12-10", "key": "billa|ehrmann high protein karamell pudding|0.2kg", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|billa schokotropfen zartbitter|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|billa schokotropfen vollmilch|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|maggi magic asia noodle cup chili|0.063kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|lorenz naturals salz light|0.095kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|efko rote ruben salat in streifen|0.67kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|efko selleriesalat streifen|0.67kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|milka erdbeer joghurt|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|iglo fischstabchen|0.45kg", "store": "BILLA", "pct": 33.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|milka choco minis|0.185kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|cotes du rhone reserve du palais|0.75l", "store": "BILLA", "pct": 33.0, "price": 3.32}
+{"date": "2026-12-10", "key": "billa|kelly s giant snips|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|milka choco moo|0.2kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|yo fresh sirup zitrone melisse minze|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|milka oreo|0.1kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|lorenz naturals rosmarin|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|milka choco cookies nuts|0.168kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|kelly s linsen snips|0.13kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips cheese onion|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel feurige gulaschsuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|maggi geniesser kase sauce|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|yo fruchtsirup orange ohne zucker|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|yo fruchtsirup zitrone limette ohne zucker|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|billa lachs mariniert krauter pfeffer knoblauch|0.25kg", "store": "BILLA", "pct": 33.0, "price": 4.99}
+{"date": "2026-12-10", "key": "billa|efko krautsalat mit kummel|0.69kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|maggi lachs sahne gratin|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|bonne maman feigen konfiture|0.37kg", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|sprite|1.0l", "store": "BILLA", "pct": 33.0, "price": 1.39}
+{"date": "2026-12-10", "key": "billa|fanta|1.0l", "store": "BILLA", "pct": 33.0, "price": 1.39}
+{"date": "2026-12-10", "key": "billa|maxi creamy peanut caramel|0.045kg", "store": "BILLA", "pct": 33.0, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|maxi nut salted peanut|0.046kg", "store": "BILLA", "pct": 33.0, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|maxi nut dark chocolate peanut|0.046kg", "store": "BILLA", "pct": 33.0, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|vegavita peppersweet gefullt mit frischcreme|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|kase gemuse tricolore die kasemacher|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|coca cola|1.0l", "store": "BILLA", "pct": 33.0, "price": 1.39}
+{"date": "2026-12-10", "key": "billa|coca cola zero|1.0l", "store": "BILLA", "pct": 33.0, "price": 1.39}
+{"date": "2026-12-10", "key": "billa|milka cake choc|0.175kg", "store": "BILLA", "pct": 33.0, "price": 2.36}
+{"date": "2026-12-10", "key": "billa|iglo pazifische scholle natur|0.225kg", "store": "BILLA", "pct": 33.0, "price": 6.99}
+{"date": "2026-12-10", "key": "billa|billa genusswelt kokos cashews|0.13kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|yo sirup multivitamin|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|billa wildlachs filets|0.25kg", "store": "BILLA", "pct": 33.0, "price": 4.99}
+{"date": "2026-12-10", "key": "billa|lorenz nic nac s bbq|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|milka sandwich mit tuc cracker|0.087kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|iglo backfisch stabchen|0.364kg", "store": "BILLA", "pct": 33.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|maggi pfeffer rahm sauce|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|yo ohne zucker pink paradise sirup|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|prinzen rolle minis schoko|0.188kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|efko gurken stixx|0.67kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|billa genusswelt buffel burrata|0.125kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|iglo backrohr kroketten|0.6kg", "store": "BILLA", "pct": 33.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|iglo backrohr feine welle frites|0.7kg", "store": "BILLA", "pct": 33.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|gosser naturgold alkoholfrei 6x|3.0l", "store": "BILLA", "pct": 33.0, "price": 5.94}
+{"date": "2026-12-10", "key": "billa|rauch eistee pfirsich|1.0l", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|rauch eistee zitrone|1.0l", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|innocent smoothie green antioxidant|0.75l", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|gosser naturgold alkoholfrei|0.5l", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|innocent smoothie plus berry energise|0.75l", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|innocent smoothie plus multimix vitaminbundel|0.75l", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|innocent smoothie plus tropical energise|0.75l", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|arizona white tea blueberry|0.5l", "store": "BILLA", "pct": 33.0, "price": 1.06}
+{"date": "2026-12-10", "key": "billa|arizona iced tea peach|0.5l", "store": "BILLA", "pct": 33.0, "price": 1.06}
+{"date": "2026-12-10", "key": "billa|arizona green tea honey|0.5l", "store": "BILLA", "pct": 33.0, "price": 1.06}
+{"date": "2026-12-10", "key": "billa|kelly s chips kase|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|milka ganze haselnusse|0.095kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka alpenmilch|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka haselnuss|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka noisette|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka kuhflecken|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka luflee|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka weie schokolade|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|milka traube nuss|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|lorenz nic nac s original|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|efko kartoffelsalat mit schnittlauch|0.7kg", "store": "BILLA", "pct": 33.0, "price": 2.19}
+{"date": "2026-12-10", "key": "billa|yo fruchtsirup ohne zucker pfirsich maracuja|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|billa obstmus apfel banane erdbeere|0.1kg", "store": "BILLA", "pct": 33.0, "price": 0.39}
+{"date": "2026-12-10", "key": "billa|billa porridge apfel banane|0.1kg", "store": "BILLA", "pct": 33.0, "price": 0.39}
+{"date": "2026-12-10", "key": "billa|billa obstmus apfel banane mango|0.1kg", "store": "BILLA", "pct": 33.0, "price": 0.39}
+{"date": "2026-12-10", "key": "billa|billa obstmus apfel pfirsich marille|0.1kg", "store": "BILLA", "pct": 33.0, "price": 0.39}
+{"date": "2026-12-10", "key": "billa|hochriegl rose baby|0.2l", "store": "BILLA", "pct": 33.0, "price": 1.79}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel deftige gemusesuppe mit kartoffeln und speck|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|milka biscoff|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|maggi magic asia nudel snack curry|0.062kg", "store": "BILLA", "pct": 33.0, "price": 0.86}
+{"date": "2026-12-10", "key": "billa|maggi magic asia nudel snack huhn|0.062kg", "store": "BILLA", "pct": 33.0, "price": 0.86}
+{"date": "2026-12-10", "key": "billa|maggi magic asia nudel snack duck taste|0.062kg", "store": "BILLA", "pct": 33.0, "price": 0.86}
+{"date": "2026-12-10", "key": "billa|kotanyi bauernbrot gewurzzubereitung|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|recheis goldmarke sternchen|0.25kg", "store": "BILLA", "pct": 33.0, "price": 1.07}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips x cut paprika|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|iglo fischstabchen glutenfrei|0.36kg", "store": "BILLA", "pct": 33.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|kotanyi lebkuchen grossmutter art|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips x cut meersalz|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|prinzen rolle schoko|0.352kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|knorr meisterkessel huhnersuppe|0.5kg", "store": "BILLA", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "billa|milka sweet winter tafel|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|lorenz nic nac s saur cream|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|arizona iced tea lemon|0.5l", "store": "BILLA", "pct": 33.0, "price": 1.06}
+{"date": "2026-12-10", "key": "billa|iglo backrohr fritteuse pommes frites|0.9kg", "store": "BILLA", "pct": 33.0, "price": 3.19}
+{"date": "2026-12-10", "key": "billa|baguette|0.4kg", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|peppersweet pikant mit frischkase die kasemacher|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|iglo polar dorsch filets msc|0.4kg", "store": "BILLA", "pct": 33.0, "price": 5.99}
+{"date": "2026-12-10", "key": "billa|iglo fisch n crunch msc|0.36kg", "store": "BILLA", "pct": 33.0, "price": 6.99}
+{"date": "2026-12-10", "key": "billa|yo sirup aperitivo|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|yo sirup mojito|0.7l", "store": "BILLA", "pct": 33.0, "price": 2.66}
+{"date": "2026-12-10", "key": "billa|prinzen rolle stories|0.33kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips wm mexican salsa|0.13kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips wm american burger style|0.13kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|gosser soda zitron radler|0.5l", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|sunnypepp mit frischkase die kasemacher|0.14kg", "store": "BILLA", "pct": 33.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|gosser marzen|0.5l", "store": "BILLA", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "billa|hochriegl trocken baby|0.2l", "store": "BILLA", "pct": 33.0, "price": 1.79}
+{"date": "2026-12-10", "key": "billa|billa vanillekipferl|0.4kg", "store": "BILLA", "pct": 33.0, "price": 3.99}
+{"date": "2026-12-10", "key": "billa|glade touch fresh pure clean linen minispray nachfuller|1.0Stk", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz naturals meersalz mit pfeffer|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz naturals paprika|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz naturals knoblauch krauter|0.11kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|iglo polar dorsch mediterrane art|0.3kg", "store": "BILLA", "pct": 33.0, "price": 5.99}
+{"date": "2026-12-10", "key": "billa|maggi magic asia instant nudeln chili|0.062kg", "store": "BILLA", "pct": 33.0, "price": 0.86}
+{"date": "2026-12-10", "key": "billa|milka oreo sandwich|0.092kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "billa|eco by naty windeln gr 5|22.0Stk", "store": "BILLA", "pct": 33.0, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips paprika|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips western style|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips salz|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|lorenz crunchips red chili|0.15kg", "store": "BILLA", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|ultje erdnusse gerostet gesalzen|0.18kg", "store": "BILLA", "pct": 33.0, "price": 1.66}
+{"date": "2026-12-10", "key": "billa|ultje erdnusse ohne fett pikant|0.18kg", "store": "BILLA", "pct": 33.0, "price": 1.66}
+{"date": "2026-12-10", "key": "billa|ultje erdnusse gerostet ohne salz|0.18kg", "store": "BILLA", "pct": 33.0, "price": 1.66}
+{"date": "2026-12-10", "key": "billa|inzersdorfer puten chili con carne|0.4kg", "store": "BILLA", "pct": 33.0, "price": 2.32}
+{"date": "2026-12-10", "key": "billa|milka erdnuss crisp|0.09kg", "store": "BILLA", "pct": 33.0, "price": 1.32}
+{"date": "2026-12-10", "key": "penny|saucen|0.24l", "store": "PENNY", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|schwedenbomben|0.108kg", "store": "PENNY", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|nutella eisbecher|0.47l", "store": "PENNY", "pct": 33.0, "price": 3.99}
+{"date": "2026-12-10", "key": "penny|prinzenrolle|0.188kg", "store": "PENNY", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|cerealien|0.41kg", "store": "PENNY", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|prinzenrolle|0.352kg", "store": "PENNY", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "penny|cerealien|0.375kg", "store": "PENNY", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|after eight|0.2kg", "store": "PENNY", "pct": 33.0, "price": 2.99}
+{"date": "2026-12-10", "key": "penny|karotten|1.0kg", "store": "PENNY", "pct": 33.0, "price": 0.99}
+{"date": "2026-12-10", "key": "penny|sugo|0.36kg", "store": "PENNY", "pct": 33.0, "price": 2.33}
+{"date": "2026-12-10", "key": "penny|trauben weiss kernlos|0.5kg", "store": "PENNY", "pct": 33.0, "price": 1.99}
+{"date": "2026-12-10", "key": "lidl|muller joghurt mit der ecke|0.15kg", "store": "Lidl", "pct": 33.0, "price": 0.67}
+{"date": "2026-12-10", "key": "billa|radatz beinschinken|0.15kg", "store": "BILLA", "pct": 32.5, "price": 2.49}
+{"date": "2026-12-10", "key": "eurospar|alpi butterschmalz|0.5kg", "store": "EUROSPAR", "pct": 32.1, "price": 5.49}
+{"date": "2026-12-10", "key": "interspar|alpi butterschmalz|0.5kg", "store": "INTERSPAR", "pct": 32.1, "price": 5.49}
+{"date": "2026-12-10", "key": "billa|snickers riegel protein|0.047kg", "store": "BILLA", "pct": 32.0, "price": 1.69}
+{"date": "2026-12-10", "key": "billa|mars riegel protein|0.05kg", "store": "BILLA", "pct": 32.0, "price": 1.69}
+{"date": "2026-12-10", "key": "billa|larsen heringsfilet in paprikacreme|0.2kg", "store": "BILLA", "pct": 32.0, "price": 1.69}
+{"date": "2026-12-10", "key": "penny|mascarpone|0.5kg", "store": "PENNY", "pct": 32.0, "price": 2.66}
+{"date": "2026-12-10", "key": "penny|knollensellerie|1.0kg", "store": "PENNY", "pct": 32.0, "price": 1.69}
+{"date": "2026-12-10", "key": "billa|vorarlbergmilch landle kasespezialitaten|0.18kg", "store": "BILLA", "pct": 31.9, "price": 2.99}
+{"date": "2026-12-10", "key": "billa plus|vorarlbergmilch landle kasebox|0.18kg", "store": "BILLA PLUS", "pct": 31.9, "price": 2.99}
+{"date": "2026-12-10", "key": "hofer|bellasan rapsol|1.0l", "store": "HOFER", "pct": 31.8, "price": 1.29}
+{"date": "2026-12-10", "key": "lidl|eskimo cornetto|0.54l", "store": "Lidl", "pct": 31.5, "price": 4.79}
+{"date": "2026-12-10", "key": "hofer|sodastream wassersprudler crystal|1.0Stk", "store": "HOFER", "pct": 31.2, "price": 55.0}
+{"date": "2026-12-10", "key": "billa plus|coca cola cola|2.0l", "store": "BILLA PLUS", "pct": 31.1, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|jim beam bourbon whiskey|0.7l", "store": "BILLA", "pct": 31.0, "price": 12.99}
+{"date": "2026-12-10", "key": "billa|coca cola|2.0l", "store": "BILLA", "pct": 31.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|mautner markhof estragonsenf|0.33kg", "store": "BILLA", "pct": 31.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|mautner markhof kremsersenf|0.33kg", "store": "BILLA", "pct": 31.0, "price": 1.49}
+{"date": "2026-12-10", "key": "billa|marlenka honigtorte klassik|0.8kg", "store": "BILLA", "pct": 31.0, "price": 9.99}
+{"date": "2026-12-10", "key": "billa|billa heumilch gouda|0.15kg", "store": "BILLA", "pct": 31.0, "price": 1.99}
+{"date": "2026-12-10", "key": "billa|julius meinl premium collection caffe crema ganze bohne|1.0kg", "store": "BILLA", "pct": 31.0, "price": 19.99}
+{"date": "2026-12-10", "key": "billa|julius meinl premium collection espresso ganze bohne|1.0kg", "store": "BILLA", "pct": 31.0, "price": 19.99}
+{"date": "2026-12-10", "key": "penny|smoothie plus|0.3l", "store": "PENNY", "pct": 31.0, "price": 1.99}
+{"date": "2026-12-10", "key": "hofer|casali schokobananen baumbehang|0.19kg", "store": "HOFER", "pct": 31.0, "price": 3.79}
+{"date": "2026-12-10", "key": "hofer|sonnhof schweinefaschiertes|1.0kg", "store": "HOFER", "pct": 30.8, "price": 4.49}
+{"date": "2026-12-10", "key": "spar|jacobs monarch|0.5kg", "store": "SPAR", "pct": 30.8, "price": 8.99}
+{"date": "2026-12-10", "key": "maximarkt|jacobs monarch|0.5kg", "store": "Maximarkt", "pct": 30.8, "price": 8.99}
+{"date": "2026-12-10", "key": "spar|tirol milch feiner tiroler|0.1kg", "store": "SPAR", "pct": 30.7, "price": 1.49}
+{"date": "2026-12-10", "key": "interspar|spar feinstes geflugel hendl filetschnitzel|0.48kg", "store": "INTERSPAR", "pct": 30.5, "price": 5.69}
+{"date": "2026-12-10", "key": "spar|spar feinstes geflugel hendl filetschnitzel|0.48kg", "store": "SPAR", "pct": 30.5, "price": 5.69}
+{"date": "2026-12-10", "key": "billa|da komm ich her apfel|1.0kg", "store": "BILLA", "pct": 30.2, "price": 1.99}
+{"date": "2026-12-10", "key": "hofer|chicoree|0.5kg", "store": "HOFER", "pct": 30.2, "price": 1.99}
+{"date": "2026-12-10", "key": "spar|milka schokolade|0.087kg", "store": "SPAR", "pct": 30.1, "price": 1.39}
+{"date": "2026-12-10", "key": "hofer|milsani butterkase|0.4kg", "store": "HOFER", "pct": 30.1, "price": 2.09}
+{"date": "2026-12-10", "key": "penny|douceur gefullte lebkuchen herzen|0.3kg", "store": "PENNY", "pct": 30.1, "price": 2.09}
+{"date": "2026-12-10", "key": "penny|douceur schokolebkuchen|0.5kg", "store": "PENNY", "pct": 30.1, "price": 2.65}
+{"date": "2026-12-10", "key": "hofer|monarc schoko bananen baumbehang|0.225kg", "store": "HOFER", "pct": 30.1, "price": 2.79}
+{"date": "2026-12-10", "key": "hofer|weingut edlmoser friends gruner veltliner freundeskreis|0.75l", "store": "HOFER", "pct": 30.1, "price": 3.49}
+{"date": "2026-12-10", "key": "lidl|weingut muller riesling kalk steine|0.75l", "store": "Lidl", "pct": 30.1, "price": 4.05}
+{"date": "2026-12-10", "key": "lidl|weingut kolkmann roter veltliner|0.75l", "store": "Lidl", "pct": 30.0, "price": 5.59}
+{"date": "2026-12-10", "key": "lidl|weingut kolkmann zweigelt perfektion|0.75l", "store": "Lidl", "pct": 30.0, "price": 5.59}
+{"date": "2026-12-10", "key": "lidl|weingut tesch blaufrankisch|0.75l", "store": "Lidl", "pct": 30.0, "price": 4.89}
+{"date": "2026-12-10", "key": "hofer|golden seafood marinierte lachsfilets|0.375kg", "store": "HOFER", "pct": 30.0, "price": 6.99}
+{"date": "2026-12-10", "key": "lidl|weingut muller gruner veltliner ried himmelreich|0.75l", "store": "Lidl", "pct": 30.0, "price": 6.99}
+{"date": "2026-12-10", "key": "lidl|weingut walter skoff sauvignon blanc|0.75l", "store": "Lidl", "pct": 30.0, "price": 8.39}
+{"date": "2026-12-10", "key": "lidl|domane wachau riesling federspiel|0.75l", "store": "Lidl", "pct": 30.0, "price": 6.29}
+{"date": "2026-12-10", "key": "lidl|domane wachau gruner veltliner smaragd|0.75l", "store": "Lidl", "pct": 30.0, "price": 9.79}
+{"date": "2026-12-10", "key": "billa|bio gourmet prawns|0.256kg", "store": "BILLA", "pct": 30.0, "price": 9.44}
+{"date": "2026-12-10", "key": "billa|eduscho wiener gold ganze bohne|0.5kg", "store": "BILLA", "pct": 30.0, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|eduscho milde natur ganze bohne|0.5kg", "store": "BILLA", "pct": 30.0, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|eduscho wiener gold gemahlen|0.5kg", "store": "BILLA", "pct": 30.0, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|eduscho milde natur gemahlen|0.5kg", "store": "BILLA", "pct": 30.0, "price": 7.99}
+{"date": "2026-12-10", "key": "billa|eduscho caffe crema brasilien ganze bohne|1.0kg", "store": "BILLA", "pct": 30.0, "price": 15.99}
+{"date": "2026-12-10", "key": "billa|bio garnelen mediterran|0.25kg", "store": "BILLA", "pct": 30.0, "price": 7.55}
+{"date": "2026-12-10", "key": "billa|kabeljau filets paniert|0.225kg", "store": "BILLA", "pct": 30.0, "price": 6.29}
+{"date": "2026-12-10", "key": "billa|hafervoll bio organic flapjack cocoa nib hazelnut|0.06kg", "store": "BILLA", "pct": 30.0, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|hafervoll bio organic flapjack banana brazil nut|0.06kg", "store": "BILLA", "pct": 30.0, "price": 1.59}
+{"date": "2026-12-10", "key": "billa|billa steirischer prosciutt|0.1kg", "store": "BILLA", "pct": 30.0, "price": 2.79}
+{"date": "2026-12-10", "key": "billa|martini frizzante rosato|0.75l", "store": "BILLA", "pct": 30.0, "price": 6.99}
+{"date": "2026-12-10", "key": "billa|milka mini cones 8er|0.2l", "store": "BILLA", "pct": 30.0, "price": 3.49}
+{"date": "2026-12-10", "key": "billa|milka peanut caramel stick 3er|0.27l", "store": "BILLA", "pct": 30.0, "price": 3.49}
+{"date": "2026-12-10", "key": "billa|oreo mini cones|0.2l", "store": "BILLA", "pct": 30.0, "price": 3.49}
+{"date": "2026-12-10", "key": "billa|milka choco topped cone|0.4l", "store": "BILLA", "pct": 30.0, "price": 3.49}
+{"date": "2026-12-10", "key": "billa|eduscho espresso classico ganze bohne|1.0kg", "store": "BILLA", "pct": 30.0, "price": 15.99}
+{"date": "2026-12-10", "key": "billa|eduscho crema elegante|1.0kg", "store": "BILLA", "pct": 30.0, "price": 15.99}
+{"date": "2026-12-10", "key": "penny|gefullte lebkuchenherzen|0.3kg", "store": "PENNY", "pct": 30.0, "price": 2.09}
+{"date": "2026-12-10", "key": "penny|gewurzmuhlen|1.0Stk", "store": "PENNY", "pct": 30.0, "price": 2.79}
+{"date": "2026-12-10", "key": "penny|herzen sterne brezeln|0.5kg", "store": "PENNY", "pct": 30.0, "price": 2.65}
+{"date": "2026-12-10", "key": "penny|mozzarella|1.0kg", "store": "PENNY", "pct": 30.0, "price": 5.19}
+{"date": "2026-12-10", "key": "penny|birnen|1.0kg", "store": "PENNY", "pct": 30.0, "price": 2.29}
+{"date": "2026-12-10", "key": "penny|lebkuchen allerlei|0.6kg", "store": "PENNY", "pct": 30.0, "price": 2.44}
